@@ -2,7 +2,7 @@
 
 [English](README.md) · 简体中文
 
-网站：https://freemonkeyq.github.io/KeyIsle/
+网站：https://freemonkey0.github.io/KeyIsle/
 
 键屿按当前应用或输入位置自动切换 macOS 输入法。在原生规则表格中，可以按名称或标识符搜索、点击列标题按应用名称排序，直接选输入法和勾选英文标点。侧边栏可打开输入位置、快捷键、通用设置及备份与同步。缩窄窗口后，可用顶部菜单切换页面。底部显示自动切换开关、运行状态、当前输入法和切换次数。
 
@@ -10,7 +10,7 @@
 
 ## 安装
 
-Apple 芯片选 **arm64** ZIP，Intel 芯片选 **x86_64** ZIP。系统要求为 macOS 14 或更高版本。[在 GitHub Releases 下载键屿](https://github.com/FreemonkeyQ/KeyIsle/releases/latest)
+Apple 芯片选 **arm64** ZIP，Intel 芯片选 **x86_64** ZIP。系统要求为 macOS 14 或更高版本。[在 GitHub Releases 下载键屿](https://github.com/freemonkey0/KeyIsle/releases/latest)
 
 ### 首次打开
 

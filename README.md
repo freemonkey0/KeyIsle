@@ -2,7 +2,7 @@
 
 English · [简体中文](README.zh-CN.md)
 
-Website: https://freemonkeyq.github.io/KeyIsle/
+Website: https://freemonkey0.github.io/KeyIsle/
 
 KeyIsle remembers which keyboard input source you want in each Mac app or text field. For example, you can use ABC in Terminal and a Chinese input method in your messaging app. The service can start in the background and creates the rule editor when you first open it.
 
@@ -10,7 +10,7 @@ KeyIsle remembers which keyboard input source you want in each Mac app or text f
 
 ## Install
 
-Download the **arm64** ZIP for Apple silicon or **x86_64** for Intel. Requires macOS 14 or later. [Download KeyIsle from GitHub Releases](https://github.com/FreemonkeyQ/KeyIsle/releases/latest)
+Download the **arm64** ZIP for Apple silicon or **x86_64** for Intel. Requires macOS 14 or later. [Download KeyIsle from GitHub Releases](https://github.com/freemonkey0/KeyIsle/releases/latest)
 
 ### First launch
 
